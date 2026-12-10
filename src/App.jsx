@@ -1,5 +1,6 @@
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
+
 import Header from './Components/Header'
 import Footer from './Components/Footer'
 import Home from './Pages/Home'
@@ -8,7 +9,7 @@ import EditArticle from './Pages/EditArticle'
 
 function App() {
   return (
-    <BrowserRouter>
+    <>
       <Header />
 
       <Routes>
@@ -18,7 +19,7 @@ function App() {
       </Routes>
 
       <Footer />
-    </BrowserRouter>
+    </>
   )
 }
 
